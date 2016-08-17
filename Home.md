@@ -1,14 +1,12 @@
 #The Decider
 
-This is our strategic decision support service (SDSS), built on based on the ideas:
+This is our strategic decision support service (SDSS), based on the ideas:
 
 -A data-driven decision is more desirable than an uninformed decision.
 
 -A black-box implementation can remove the need for human input, e.g. desirable in high-throughput applications.
 
-We are developing it in the Density Functional Theory (DFT) domain, because we have accesses to a reasonable amount of data. see  [Jacob](https://github.com/wallerlab/jacob).
-
-The app is currently based on [Grails](https://grails.org/) for the font end, and a thin wrapper over [Gambit](https://github.com/gambitproject/gambit).
+The app is currently based on [Grails](https://grails.org/) for the font end, and a thin wrapper over [Gambit](https://github.com/gambitproject/gambit). We are developing it in the Density Functional Theory (DFT) domain, because we have accesses to a reasonable amount of data. see  [Jacob](https://github.com/wallerlab/jacob).
 
 The domain models in this system are the:
 
@@ -44,8 +42,6 @@ The app is essentially a pipeline, starting with an input form a user in the for
    - gameTheoryGamePopulator is used to .constructGame(strategies) resulting in gamePayoffs.
 
    - gemeTheoryManager.findNAshEquilibria(gamePayoffs, smiles) is used to solved
-
-
 
 
 The knowledge base is obtained from JACOB, this will be achieved via RESTful calls.
