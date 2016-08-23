@@ -1,4 +1,4 @@
-#The Decider: Strategic Decision Support Service 
+#Strategic Decision Support Service 
 
 
 Based on the ideas:
