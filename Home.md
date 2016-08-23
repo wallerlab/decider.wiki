@@ -1,4 +1,5 @@
-#The Decider - strategic decision support service (SDSS)
+#The Decider - Strategic Decision Support Service 
+
 
 Based on the ideas:
 
