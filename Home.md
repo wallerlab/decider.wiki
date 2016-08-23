@@ -1,6 +1,6 @@
-#The Decider
+#The Decider - strategic decision support service (SDSS)
 
-This is our strategic decision support service (SDSS), based on the ideas:
+Based on the ideas:
 
 -A data-driven decision is more desirable than an uninformed decision.
 
