@@ -1,13 +1,16 @@
 #Strategic Decision Support Service 
 
-
-Based on the ideas:
+Based on 2 key ideas:
 
 -A data-driven decision is more desirable than an uninformed decision.
 
 -A black-box implementation can remove the need for human input, e.g. desirable in high-throughput applications.
 
-The app is currently based on [Grails](https://grails.org/) for the font end, and a thin wrapper over [Gambit](https://github.com/gambitproject/gambit). We are developing it in the Density Functional Theory (DFT) domain, because we have accesses to a reasonable amount of data. see  [Jacob](https://github.com/wallerlab/jacob).
+The app is currently based on [Grails](https://grails.org/) for the font end, and a thin wrapper over [Gambit](https://github.com/gambitproject/gambit).
+
+We are developing it in the Density Functional Theory (DFT) domain, because we have accesses to a reasonable amount of data. see  [Jacob](https://github.com/wallerlab/jacob).
+
+#Domain Models
 
 The domain models in this system are the:
 
@@ -20,6 +23,8 @@ The domain models in this system are the:
 -PayoffMatrix interface and a NDimensionalPayoffMatrix which is an implementation which also extends the NDimensionalMatrix. (PayoffMatrix adds an additional list to Matrix  in order to store the playerStrategies).
 
 -OutputMethod functional, basis set, weight which is the payoff?, and normalizedWeight (?), and numAppearances is the number of datapoints used to support this decision.
+
+#WorkFlow
 
 The app is essentially a pipeline, starting with an input form a user in the form of a 3D sketcher, and some sliders for parameters. 
 
